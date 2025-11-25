@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MonitorApp</string>
+    <string name="btn_monitors">Список моніторів</string>
+    <string name="btn_manufacturers">Список виробників</string>
+    <string name="btn_queries">Запити до бази даних</string>
+    <string name="btn_charts">Діаграми</string>
+</resources>
